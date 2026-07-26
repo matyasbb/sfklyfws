@@ -1,0 +1,15 @@
+name: SkyfullBlocks
+version: 1.0.0
+main: net.skyfull.blocks.SkyfullBlocks
+api-version: '1.21'
+author: SKYFULL
+description: Vlastni custom crate bloky (8 typu) - polozitelne a rozbitelne.
+commands:
+  sblocks:
+    description: Sprava SKYFULL crate bloku
+    usage: "/sblocks give <1-8> [hrac] | list"
+    aliases: [skyblocks, sbloky]
+permissions:
+  skyfull.blocks.admin:
+    description: Umoznuje davat a spravovat crate bloky
+    default: op
